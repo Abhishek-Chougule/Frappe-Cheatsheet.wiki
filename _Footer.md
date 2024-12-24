@@ -1,3 +1,8 @@
+# HTML Footer Design
+
+Here is a stylish HTML footer design with the text "From developer, for developer ~by Abhishek Chougule":
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,3 +42,12 @@
   </div>
 </body>
 </html>
+```
+
+### Features
+- **Gradient Background:** Adds a modern, attractive look.
+- **Fixed Position:** Ensures the footer stays at the bottom of the page.
+- **Shadow Effect:** Creates a subtle 3D appearance.
+- **Responsive Design:** Adjusts nicely for different screen sizes.
+
+Copy this code into your HTML project to implement the footer design. Feel free to customize it further as needed!
